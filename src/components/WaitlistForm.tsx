@@ -117,7 +117,7 @@ export function WaitlistForm() {
       <button className="btn" type="submit" disabled={pending}>
         {pending ? "Saving your seat…" : "Save Your Seat"}
       </button>
-      <p className="fine">This is an invitation list for Say Grace — Dinner by Invitation. No payment is taken here.</p>
+      <p className="fine">This waitlist is for Say Grace dinners only. No payment is taken here.</p>
     </form>
   );
 }
