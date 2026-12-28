@@ -15,7 +15,7 @@ export default function HomePage() {
           <div className="wrap hero-grid">
             <div className="hero-copy">
               <p className="eyebrow">Deeply Well Daughters, LLC presents: Say Grace and Abigail&apos;s Garden</p>
-              <h1>Say Grace — Dinner by Invitation</h1>
+              <h1>Say Grace — A Dinner Invitation</h1>
               <div className="hero-body">
                 <p>
                   Delicious conversation at a place you&apos;ve been wanting to try. A beautiful place
@@ -86,7 +86,7 @@ export default function HomePage() {
               </div>
               <div>
                 <dt>Can I come on my own?</dt>
-                <dd>Yes—come solo or bring a girlfriend.</dd>
+                <dd>Yes—come solo. You are welcome on your own.</dd>
               </div>
               <div>
                 <dt>How much does dinner cost?</dt>
