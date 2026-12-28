@@ -15,7 +15,7 @@ export function SiteHeader({ current = "home" }: SiteHeaderProps) {
       <div className="wrap header-row">
         <Link className="brand" href="/">
           <span className="brand-name">Deeply Well Daughters, LLC</span>
-          <span className="brand-place">presents Say Grace and Gathering Graces</span>
+          <span className="brand-place">presents Say Grace and Summer Salons</span>
         </Link>
         <nav className="nav" aria-label="Primary">
           <Link href={sayGraceHref} aria-current={onHome ? "page" : undefined}>
