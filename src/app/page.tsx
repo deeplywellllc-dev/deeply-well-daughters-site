@@ -14,12 +14,12 @@ export default function HomePage() {
         <section className="hero" id="say-grace">
           <div className="wrap hero-grid">
             <div className="hero-copy">
-              <p className="eyebrow">Deeply Well Daughters, LLC presents: Say Grace and Abigail&apos;s Garden</p>
+              <p className="eyebrow">Deeply Well Daughters, LLC presents: Say Grace and Gathering Graces</p>
               <h1>Say Grace — A Dinner Invitation</h1>
               <div className="hero-body">
                 <p>
                   Delicious conversation at a place you&apos;ve been wanting to try. A beautiful place
-                  setting. One long table hosted for women across generations. With a hand-crafted
+                  setting. One long table hosted for women across generations. With a handcrafted
                   gift.
                 </p>
                 <p>
@@ -53,7 +53,10 @@ export default function HomePage() {
               dinner is for you. At Say Grace, nobody&apos;s pitching and nobody&apos;s working the
               room. Plenty to share. Room to breathe.
             </p>
-            <p>The evening continues with the Gathering Graces table book.</p>
+            <p>
+              The evening continues with Gathering Graces, our handcrafted linen-and-gold-foil table
+              book.
+            </p>
           </div>
         </section>
 
@@ -97,10 +100,10 @@ export default function HomePage() {
                 <dd>Write to us before dinner and let us know.</dd>
               </div>
               <div>
-                <dt>What about Abigail&apos;s Garden?</dt>
+                <dt>What about Summer Salons?</dt>
                 <dd>
-                  Abigail&apos;s Garden — The Summer Salon is coming this summer.{" "}
-                  <Link className="text-link" href="/abigails-garden">Visit Abigail&apos;s Garden</Link>
+                  Summer Salons are seasonal intergenerational gatherings coming Summer 2027.{" "}
+                  <Link className="text-link" href="/summer-salons">Visit Summer Salons</Link>
                 </dd>
               </div>
             </dl>
@@ -118,7 +121,7 @@ export default function HomePage() {
               <p>
                 Write to{" "}
                 <a href="mailto:deeplywellllc@gmail.com">deeplywellllc@gmail.com</a>
-                {" "}with a question about Say Grace or Abigail&apos;s Garden.
+                {" "}with a question about Say Grace, Gathering Graces, or Summer Salons.
               </p>
             </div>
             <WaitlistForm />

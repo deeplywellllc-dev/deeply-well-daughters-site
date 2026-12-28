@@ -6,7 +6,7 @@ export const SAY_GRACE_INTEREST = {
 export const LEGACY_INTERESTS = [
   {
     id: "garden",
-    label: "Abigail's Garden — The Summer Salon — Invitation List",
+    label: "Summer Salons",
   },
   {
     id: "book",
