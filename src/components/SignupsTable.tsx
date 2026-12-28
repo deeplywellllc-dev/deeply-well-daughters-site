@@ -10,6 +10,10 @@ function stamp(value: string | Date): string {
   return date.toLocaleString("en-US", { dateStyle: "medium", timeStyle: "short" });
 }
 
+function cell(value: string | null | undefined): string {
+  return value && value.trim() !== "" ? value : "—";
+}
+
 export function SignupsTable({ rows }: { rows: SignupRecord[] }) {
   const router = useRouter();
 
@@ -47,6 +51,10 @@ export function SignupsTable({ rows }: { rows: SignupRecord[] }) {
                 <th>Name</th>
                 <th>Email</th>
                 <th>City</th>
+                <th>Age</th>
+                <th>Conversation topics</th>
+                <th>Friend email</th>
+                <th>Dietary preferences</th>
                 <th>Interest</th>
                 <th>Note</th>
                 <th></th>
@@ -58,9 +66,13 @@ export function SignupsTable({ rows }: { rows: SignupRecord[] }) {
                   <td>{stamp(row.created_at)}</td>
                   <td>{row.full_name}</td>
                   <td>{row.email}</td>
-                  <td>{row.city || "—"}</td>
+                  <td>{cell(row.city)}</td>
+                  <td>{cell(row.age)}</td>
+                  <td>{cell(row.conversation_topics)}</td>
+                  <td>{cell(row.friend_email)}</td>
+                  <td>{cell(row.dietary_preferences)}</td>
                   <td>{row.interests.map(interestLabel).join("; ")}</td>
-                  <td>{row.note || "—"}</td>
+                  <td>{cell(row.note)}</td>
                   <td>
                     <button className="text-btn" type="button" onClick={() => remove(row.id)}>
                       Remove

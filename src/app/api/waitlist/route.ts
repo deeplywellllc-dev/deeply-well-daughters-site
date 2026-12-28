@@ -6,7 +6,7 @@ export const runtime = "nodejs";
 
 export async function POST(request: Request) {
   const length = Number(request.headers.get("content-length") ?? "0");
-  if (Number.isFinite(length) && length > 8000) {
+  if (Number.isFinite(length) && length > 16000) {
     return NextResponse.json({ error: "That note is a little long. Please shorten it and try again." }, { status: 413 });
   }
   if (!rateLimit(clientKey(request, "waitlist"), 8, 10 * 60 * 1000)) {
