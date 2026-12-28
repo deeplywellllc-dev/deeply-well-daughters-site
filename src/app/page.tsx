@@ -20,7 +20,7 @@ export default function HomePage() {
                 <p>
                   Delicious conversation at a place you&apos;ve been wanting to try. A beautiful place
                   setting. One long table hosted for women across generations. With a hand-crafted
-                  gift to take home.
+                  gift.
                 </p>
                 <p>
                   You know those evenings when the company is so good, nobody&apos;s in a hurry to
@@ -49,7 +49,7 @@ export default function HomePage() {
         <section className="section section-linen" id="experience">
           <div className="wrap experience">
             <p>
-              If you&apos;ve ever left a mixer promising yourself you&apos;d stay home next time, this
+              If you&apos;ve ever left a mixer promising yourself you&apos;d stay on the couch next time, this
               dinner is for you. At Say Grace, nobody&apos;s pitching and nobody&apos;s working the
               room. Plenty to share. Room to breathe.
             </p>
