@@ -67,7 +67,7 @@ export function WaitlistForm() {
     return (
       <div className="confirm" role="status">
         <p className="hand">We saved your seat.</p>
-        <p>Thank you for writing. We will be in touch as the table and the Say Grace line open.</p>
+        <p>Thank you for writing. We will be in touch as Say Grace and Abigail&apos;s Garden open.</p>
       </div>
     );
   }

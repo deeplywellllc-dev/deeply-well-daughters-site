@@ -10,7 +10,7 @@ export default function HomePage() {
       <header className="site-header">
         <div className="wrap header-row">
           <a className="brand" href="#top">
-            <span className="brand-name">Deeply Well Daughters</span>
+            <span className="brand-name">Deeply Well Daughters, LLC</span>
             <span className="brand-place">Charlotte, North Carolina</span>
           </a>
           <nav className="nav" aria-label="Primary">
@@ -56,12 +56,19 @@ export default function HomePage() {
         <section className="section" id="garden">
           <div className="wrap split">
             <div>
-              <p className="eyebrow">Abigail&apos;s Garden Gathering</p>
-              <h2>Women across generations, one unhurried table.</h2>
+              <p className="eyebrow">Abigail&apos;s Garden — The Summer Salon</p>
+              <h2>The Summer Salon</h2>
               <p>
-                Abigail&apos;s Garden is the heart of Deeply Well Daughters. Women come for
-                conversation, hospitality, reciprocity, and belonging. The table is set for presence,
-                with time enough to listen and room enough to be known.
+                If you&apos;ve ever peeled a sticky name tag off your blouse in the parking lot and
+                promised yourself you&apos;re staying home next time, this is for you.
+              </p>
+              <p>
+                At Abigail&apos;s Garden, nobody&apos;s pitching and nobody&apos;s working the
+                room—just real food, good conversation, and a table that&apos;s glad you came.
+              </p>
+              <p>
+                And when you get to the parking lot, you&apos;ll be laughing at the group pic someone
+                just sent to your phone.
               </p>
               <ul className="lines">
                 <li>Nothing to prove. Plenty to share. Room to breathe.</li>
@@ -87,12 +94,15 @@ export default function HomePage() {
         <section className="section section-linen" id="say-grace">
           <div className="wrap">
             <div className="section-head">
-              <p className="eyebrow">Publishing and hostess goods</p>
+              <p className="eyebrow">Say Grace — Dinner by Invitation</p>
               <h2>Say Grace</h2>
               <p>
-                The journal and the table pieces carry the care of an evening home. A guest can leave
-                with a place to write down who was there, and a host can set the next table with the
-                same floral details.
+                A small table of women across ages, hosted at a spot you&apos;ve been wanting to try.
+                Bring a girlfriend and stay awhile.
+              </p>
+              <p>
+                The evening continues with the Gathering Graces table book and a little heirloom gift
+                to take home.
               </p>
             </div>
 
@@ -104,8 +114,8 @@ export default function HomePage() {
                   width={800}
                   height={355}
                 />
-                <p className="pill">Hero SKU · Founding Edition Pre-Order</p>
-                <h3>Say Grace Table Book</h3>
+                <p className="pill">Founding Edition Pre-Order</p>
+                <h3>Gathering Graces</h3>
                 <p>
                   A linen hardcover gratitude and gathering journal with a gold-foil botanical
                   medallion, organized in four floral chapters: Hibiscus Rose, Marigold, Lavender,
@@ -127,12 +137,12 @@ export default function HomePage() {
                   width={1400}
                   height={1203}
                 />
-                <p className="pill">Hostess Event Merch Bundle</p>
-                <h3>Stoppers, linen, and charms</h3>
+                <p className="pill">Heirloom Gifts</p>
+                <h3>A little heirloom gift to take home</h3>
                 <p>
                   Hand-painted floral ceramic bottle stoppers, paired with heirloom linen napkins and
-                  botanical glass charms, gathered in a keepsake box for Abigail&apos;s Garden tables
-                  and partner gatherings.
+                  botanical glass charms, gathered in a keepsake box so the care of the evening can
+                  follow you home.
                 </p>
                 <ul className="flora">
                   <li>Hibiscus Rose</li>
@@ -155,13 +165,14 @@ export default function HomePage() {
             <p className="hand heart-hand">Nothing to prove. Plenty to share. Room to breathe.</p>
             <p>
               Deeply Well Daughters, LLC is led by Risa R. Murray, MBA, Founder and CEO, in
-              Charlotte, North Carolina. The house keeps two things near: a table where women can
-              arrive as they are, and goods made for the hands that host.
+              Charlotte, North Carolina. The house keeps two gatherings near: Say Grace dinners by
+              invitation, and Abigail&apos;s Garden summer salons. Guests leave with Gathering Graces
+              close at hand, and a little heirloom gift to take home.
             </p>
             <p>
               Write to{" "}
               <a href="mailto:deeplywellllc@gmail.com">deeplywellllc@gmail.com</a>
-              {" "}with a question about the gathering or the Say Grace line.
+              {" "}with a question about Say Grace or Abigail&apos;s Garden.
             </p>
           </div>
         </section>
@@ -172,8 +183,8 @@ export default function HomePage() {
               <p className="eyebrow">Invitation and pre-order interest</p>
               <h2>Save Your Seat</h2>
               <p>
-                Tell us how you would like to join. Choose the gathering, the founding edition of the
-                Table Book, the hostess bundle, or more than one.
+                Tell us how you would like to join. Choose Abigail&apos;s Garden, the Gathering
+                Graces founding edition, Heirloom Gifts, or more than one.
               </p>
               <p className="hand">We Saved You a Seat.</p>
             </div>

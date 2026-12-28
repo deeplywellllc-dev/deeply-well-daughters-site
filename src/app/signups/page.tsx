@@ -8,7 +8,7 @@ import { listSignups } from "@/lib/signups";
 export const dynamic = "force-dynamic";
 
 export const metadata = {
-  title: "Signup list · Deeply Well Daughters",
+  title: "Signup list · Deeply Well Daughters, LLC",
   robots: { index: false, follow: false },
 };
 
@@ -20,7 +20,7 @@ export default async function SignupsPage() {
   return (
     <main className="admin-page">
       <div className="wrap">
-        <Link className="text-link" href="/">Back to Deeply Well Daughters</Link>
+        <Link className="text-link" href="/">Back to Deeply Well Daughters, LLC</Link>
         {!signedIn ? (
           <SignupsGate locked={!configured} />
         ) : (

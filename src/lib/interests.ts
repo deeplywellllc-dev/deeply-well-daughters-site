@@ -1,15 +1,15 @@
 export const INTERESTS = [
   {
     id: "garden",
-    label: "Abigail's Garden Gathering — Invitation List",
+    label: "Abigail's Garden — The Summer Salon — Invitation List",
   },
   {
     id: "book",
-    label: "Say Grace Table Book — Founding Edition Pre-Order",
+    label: "Gathering Graces Table Book — Founding Edition Pre-Order",
   },
   {
     id: "merch",
-    label: "Say Grace Hostess Event Merch Bundle — Early Access",
+    label: "Say Grace Heirloom Gifts — Early Access",
   },
 ] as const;
 
