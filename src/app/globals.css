@@ -144,7 +144,7 @@ p { margin: 0 0 1rem; }
   border: 1px solid var(--green);
 }
 
-.hero { padding: 4.5rem 0 3.5rem; }
+.hero { padding: 4.5rem 0 3.5rem; scroll-margin-top: 92px; }
 
 .hero h1 {
   font-size: clamp(2.35rem, 4.8vw, 3.9rem);
@@ -178,6 +178,8 @@ p { margin: 0 0 1rem; }
 }
 
 .hero-hand, .heart-hand { margin: 0.4rem 0 1.2rem; }
+
+.hero-fine { margin: 0.9rem 0 0; max-width: 28rem; }
 
 .hero-hand strong { font-weight: 600; }
 
@@ -254,8 +256,40 @@ p { margin: 0 0 1rem; }
   font-size: 0.9rem;
 }
 
-.heart { max-width: 42rem; }
+.heart, .experience, .how-it-works, .host, .faq { max-width: 42rem; }
+.experience p, .host p { font-size: 1.15rem; }
+.experience p:last-child, .host p { margin-bottom: 0; }
+.section-host { padding-top: 0; }
 .text-link { color: var(--green); }
+
+.steps {
+  list-style: none;
+  padding: 0;
+  margin: 1.6rem 0 0;
+}
+
+.steps li::marker { content: none; }
+
+.steps li {
+  font-family: var(--font-serif), serif;
+  font-size: 1.45rem;
+  line-height: 1.35;
+  padding: 1rem 0;
+  border-top: 1px solid var(--line);
+}
+
+.faq-list { margin: 1.6rem 0 0; }
+.faq-list > div {
+  padding: 1.15rem 0;
+  border-top: 1px solid var(--line);
+}
+.faq-list dt {
+  font-family: var(--font-serif), serif;
+  font-size: 1.45rem;
+  font-weight: 600;
+  margin: 0 0 0.35rem;
+}
+.faq-list dd { margin: 0; }
 
 .garden-page h1 {
   font-size: clamp(2.2rem, 4.4vw, 3.6rem);
@@ -346,6 +380,8 @@ th { font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; colo
   .brand-place { font-size: 0.78rem; }
   .nav { justify-content: flex-start; gap: 0.7rem 0.9rem; }
   .nav a { font-size: 0.9rem; }
+  .steps li, .faq-list dt { font-size: 1.25rem; }
+  .experience p, .host p { font-size: 1.05rem; }
   .btn-small { padding: 0.42rem 0.8rem; }
   .hero { padding-top: 2.2rem; }
   h1 { font-size: 2.7rem; }

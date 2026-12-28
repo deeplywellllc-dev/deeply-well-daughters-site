@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
 import { WaitlistForm } from "@/components/WaitlistForm";
@@ -10,22 +11,27 @@ export default function HomePage() {
       <SiteHeader current="home" />
 
       <main id="main">
-        <section className="hero" id="top">
+        <section className="hero" id="say-grace">
           <div className="wrap hero-grid">
             <div className="hero-copy">
-              <p className="eyebrow">DEEPLY WELL DAUGHTERS, LLC</p>
-              <h1>A long table. Good company. A feeling that follows you home.</h1>
+              <p className="eyebrow">Deeply Well Daughters, LLC presents: Say Grace and Abigail&apos;s Garden</p>
+              <h1>Say Grace — Dinner by Invitation</h1>
               <div className="hero-body">
-                <p>You know those evenings when the conversation is so good, nobody&apos;s in a hurry to leave?</p>
-                <p>We&apos;re making more room for those.</p>
-                <p>Women across generations. Conversation worth lingering over.</p>
-                <p>A beautifully set place. A little heirloom gift to take home.</p>
+                <p>
+                  Delicious conversation at a place you&apos;ve been wanting to try. A beautiful place
+                  setting. One long table hosted for women across generations. With a hand-crafted
+                  gift to take home.
+                </p>
+                <p>
+                  You know those evenings when the company is so good, nobody&apos;s in a hurry to
+                  leave? And the feeling of generosity follows you home.
+                </p>
               </div>
               <p className="hand hero-hand"><strong>We Saved You a Seat.</strong></p>
               <div className="hero-actions">
                 <a className="btn" href="#waitlist">Save Your Seat</a>
-                <a className="text-link" href="#say-grace">Say Grace — Dinner by Invitation</a>
               </div>
+              <p className="fine hero-fine">Join the waitlist for Charlotte. No payment is taken here.</p>
             </div>
             <figure className="hero-figure">
               <Image
@@ -40,96 +46,80 @@ export default function HomePage() {
           </div>
         </section>
 
-        <section className="section section-linen" id="say-grace">
-          <div className="wrap">
-            <div className="section-head">
-              <p className="eyebrow">Deeply Well Daughters, LLC</p>
-              <h2>Say Grace — Dinner by Invitation</h2>
-              <p>
-                A small table of women across ages, hosted at a spot you&apos;ve been wanting to try.
-                Bring a girlfriend and stay awhile.
-              </p>
-              <p>
-                The evening continues with the Gathering Graces table book and a little heirloom gift
-                to take home.
-              </p>
-            </div>
-
-            <div className="product-grid">
-              <article className="product">
-                <Image
-                  src="/images/say-grace-book.jpg"
-                  alt="Say Grace linen hardcover with a gold botanical medallion and open Gathering and Grace spreads"
-                  width={800}
-                  height={355}
-                />
-                <p className="pill">Gathering Graces</p>
-                <h3>The table book</h3>
-                <p>
-                  A linen hardcover gratitude and gathering journal with a gold-foil botanical
-                  medallion, organized in four floral chapters: Hibiscus Rose, Marigold, Lavender,
-                  and Rose Petal.
-                </p>
-                <p>
-                  Open Gathering &amp; Grace guestbook spreads leave room for the Date, Who&apos;s at
-                  the Table, What We Poured, and Blessings &amp; Notes.
-                </p>
-              </article>
-
-              <article className="product">
-                <Image
-                  src="/images/stoppers.jpg"
-                  alt="Four hand-painted floral ceramic stoppers: Hibiscus Rose, Marigold, Lavender, and Rose Petal"
-                  width={1400}
-                  height={1203}
-                />
-                <p className="pill">Heirloom Gifts</p>
-                <h3>A little heirloom gift to take home</h3>
-                <p>
-                  Hand-painted floral ceramic bottle stoppers, paired with heirloom linen napkins and
-                  botanical glass charms, gathered in a keepsake box so the care of the evening can
-                  follow you home.
-                </p>
-                <ul className="flora">
-                  <li>Hibiscus Rose</li>
-                  <li>Marigold</li>
-                  <li>Lavender</li>
-                  <li>Rose Petal</li>
-                </ul>
-              </article>
-            </div>
+        <section className="section section-linen" id="experience">
+          <div className="wrap experience">
+            <p>
+              If you&apos;ve ever left a mixer promising yourself you&apos;d stay home next time, this
+              dinner is for you. At Say Grace, nobody&apos;s pitching and nobody&apos;s working the
+              room. Plenty to share. Room to breathe.
+            </p>
+            <p>The evening continues with the Gathering Graces table book.</p>
           </div>
         </section>
 
-        <section className="section" id="heart">
-          <div className="wrap heart">
-            <p className="eyebrow">Our Heart</p>
-            <h2>Hospitality, kept close.</h2>
-            <p className="hand heart-hand">Nothing to prove. Plenty to share. Room to breathe.</p>
+        <section className="section" id="how-it-works">
+          <div className="wrap how-it-works">
+            <h2>How to get your invitation</h2>
+            <ol className="steps">
+              <li>1. Save Your Seat. Leave your name and email below. You don&apos;t need an invitation to join the waitlist.</li>
+              <li>2. Watch your inbox. We&apos;ll write when a seat at the table is ready.</li>
+            </ol>
+          </div>
+        </section>
+
+        <section className="section section-host" id="host">
+          <div className="wrap host">
             <p>
-              Deeply Well Daughters, LLC is led by Risa R. Murray, MBA, Founder and CEO, in
-              Charlotte, North Carolina. The house keeps two gatherings near: Say Grace dinners by
-              invitation, and Abigail&apos;s Garden summer salons. Guests leave with Gathering Graces
-              close at hand, and a little heirloom gift to take home.
+              Your host is Risa R. Murray, MBA, Founder and CEO of Deeply Well Daughters, LLC, in
+              Charlotte, North Carolina.
             </p>
-            <p>
-              Write to{" "}
-              <a href="mailto:deeplywellllc@gmail.com">deeplywellllc@gmail.com</a>
-              {" "}with a question about Say Grace or Abigail&apos;s Garden.
-            </p>
+          </div>
+        </section>
+
+        <section className="section section-linen" id="before-you-come">
+          <div className="wrap faq">
+            <h2>Before you come</h2>
+            <dl className="faq-list">
+              <div>
+                <dt>Where and when are the dinners?</dt>
+                <dd>In Charlotte, North Carolina. Our first table dates will go to the waitlist first.</dd>
+              </div>
+              <div>
+                <dt>Can I come on my own?</dt>
+                <dd>Yes—come solo or bring a girlfriend.</dd>
+              </div>
+              <div>
+                <dt>How much does dinner cost?</dt>
+                <dd>No payment is taken when you join the waitlist. Full details and pricing go out with your invitation.</dd>
+              </div>
+              <div>
+                <dt>What if I have dietary needs?</dt>
+                <dd>Write to us before dinner and let us know.</dd>
+              </div>
+              <div>
+                <dt>What about Abigail&apos;s Garden?</dt>
+                <dd>
+                  Abigail&apos;s Garden — The Summer Salon is coming this summer.{" "}
+                  <Link className="text-link" href="/abigails-garden">Visit Abigail&apos;s Garden</Link>
+                </dd>
+              </div>
+            </dl>
           </div>
         </section>
 
         <section className="section section-wait" id="waitlist">
           <div className="wrap wait-grid">
             <div>
-              <p className="eyebrow">Say Grace — Dinner by Invitation</p>
               <h2>Save Your Seat</h2>
               <p>
-                Leave your name for Say Grace — Dinner by Invitation. We will write when a seat at
-                the table is ready.
+                Leave your name for a Say Grace dinner. We&apos;ll write when a seat at the table is
+                ready.
               </p>
-              <p className="hand">We Saved You a Seat.</p>
+              <p>
+                Write to{" "}
+                <a href="mailto:deeplywellllc@gmail.com">deeplywellllc@gmail.com</a>
+                {" "}with a question about Say Grace or Abigail&apos;s Garden.
+              </p>
             </div>
             <WaitlistForm />
           </div>
