@@ -7,6 +7,10 @@ export function WaitlistForm() {
   const [fullName, setFullName] = useState("");
   const [email, setEmail] = useState("");
   const [city, setCity] = useState("");
+  const [age, setAge] = useState("");
+  const [conversationTopics, setConversationTopics] = useState("");
+  const [friendEmail, setFriendEmail] = useState("");
+  const [dietaryPreferences, setDietaryPreferences] = useState("");
   const [note, setNote] = useState("");
   const [company, setCompany] = useState("");
   const [error, setError] = useState("");
@@ -25,6 +29,10 @@ export function WaitlistForm() {
           fullName,
           email,
           city,
+          age,
+          conversationTopics,
+          friendEmail,
+          dietaryPreferences,
           interests: DEFAULT_WAITLIST_INTERESTS,
           note,
           company,
@@ -57,38 +65,100 @@ export function WaitlistForm() {
       <p className="wait-interest">
         Saving a seat for <strong>{SAY_GRACE_INTEREST.label}</strong>
       </p>
-      <div className="field">
-        <label htmlFor="fullName">Full name</label>
-        <input
-          id="fullName"
-          name="fullName"
-          autoComplete="name"
-          required
-          value={fullName}
-          onChange={(event) => setFullName(event.target.value)}
-        />
+      <div className="form-row">
+        <div className="field">
+          <label htmlFor="fullName">Full name</label>
+          <input
+            id="fullName"
+            name="fullName"
+            autoComplete="name"
+            required
+            value={fullName}
+            onChange={(event) => setFullName(event.target.value)}
+          />
+        </div>
+        <div className="field">
+          <label htmlFor="email">Email</label>
+          <input
+            id="email"
+            name="email"
+            type="email"
+            autoComplete="email"
+            required
+            value={email}
+            onChange={(event) => setEmail(event.target.value)}
+          />
+        </div>
+      </div>
+      <div className="form-row">
+        <div className="field">
+          <label htmlFor="city">City</label>
+          <input
+            id="city"
+            name="city"
+            autoComplete="address-level2"
+            placeholder="Charlotte, NC"
+            value={city}
+            onChange={(event) => setCity(event.target.value)}
+          />
+        </div>
+        <div className="field">
+          <label htmlFor="age">
+            Age <span className="optional">optional</span>
+          </label>
+          <input
+            id="age"
+            name="age"
+            inputMode="numeric"
+            autoComplete="off"
+            maxLength={40}
+            value={age}
+            onChange={(event) => setAge(event.target.value)}
+          />
+        </div>
+      </div>
+      <div className="form-row">
+        <div className="field">
+          <label htmlFor="friendEmail">
+            Would you like to invite a friend? (Her email){" "}
+            <span className="optional">optional</span>
+          </label>
+          <input
+            id="friendEmail"
+            name="friendEmail"
+            type="email"
+            autoComplete="off"
+            maxLength={160}
+            value={friendEmail}
+            onChange={(event) => setFriendEmail(event.target.value)}
+          />
+        </div>
+        <div className="field">
+          <label htmlFor="dietaryPreferences">
+            Dietary preferences <span className="optional">optional</span>
+          </label>
+          <input
+            id="dietaryPreferences"
+            name="dietaryPreferences"
+            autoComplete="off"
+            maxLength={500}
+            value={dietaryPreferences}
+            onChange={(event) => setDietaryPreferences(event.target.value)}
+          />
+        </div>
       </div>
       <div className="field">
-        <label htmlFor="email">Email</label>
-        <input
-          id="email"
-          name="email"
-          type="email"
-          autoComplete="email"
-          required
-          value={email}
-          onChange={(event) => setEmail(event.target.value)}
-        />
-      </div>
-      <div className="field">
-        <label htmlFor="city">City</label>
-        <input
-          id="city"
-          name="city"
-          autoComplete="address-level2"
-          placeholder="Charlotte, NC"
-          value={city}
-          onChange={(event) => setCity(event.target.value)}
+        <label htmlFor="conversationTopics">
+          What conversation topics would you enjoy getting another woman&apos;s perspective on?{" "}
+          <span className="optional">optional</span>
+        </label>
+        <textarea
+          id="conversationTopics"
+          name="conversationTopics"
+          rows={3}
+          maxLength={1000}
+          value={conversationTopics}
+          onChange={(event) => setConversationTopics(event.target.value)}
         />
       </div>
       <div className="field">
@@ -96,7 +166,7 @@ export function WaitlistForm() {
         <textarea
           id="note"
           name="note"
-          rows={4}
+          rows={3}
           maxLength={1000}
           value={note}
           onChange={(event) => setNote(event.target.value)}
