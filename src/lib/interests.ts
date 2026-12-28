@@ -1,6 +1,6 @@
 export const SAY_GRACE_INTEREST = {
   id: "saygrace",
-  label: "Say Grace — Dinner by Invitation",
+  label: "Say Grace — A Dinner Invitation",
 } as const;
 
 export const LEGACY_INTERESTS = [
@@ -14,7 +14,7 @@ export const LEGACY_INTERESTS = [
   },
   {
     id: "merch",
-    label: "Say Grace Heirloom Gifts — Early Access",
+    label: "Say Grace Gifts — Early Access",
   },
 ] as const;
 

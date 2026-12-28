@@ -26,7 +26,7 @@ const hand = localFont({
 export const metadata: Metadata = {
   title: "Deeply Well Daughters, LLC · Charlotte",
   description:
-    "Deeply Well Daughters, LLC presents Say Grace — Dinner by Invitation and Abigail's Garden — The Summer Salon in Charlotte, North Carolina.",
+    "Deeply Well Daughters, LLC presents Say Grace — A Dinner Invitation and Abigail's Garden — The Summer Salon in Charlotte, North Carolina.",
 };
 
 export default function RootLayout({
