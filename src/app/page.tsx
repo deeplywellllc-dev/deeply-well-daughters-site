@@ -26,14 +26,15 @@ export default function HomePage() {
         <section className="hero" id="top">
           <div className="wrap hero-grid">
             <div className="hero-copy">
-              <p className="eyebrow">Deeply Well Daughters, LLC</p>
-              <h1>One unhurried table, and the warmth to take home.</h1>
-              <p className="lede">
-                Deeply Well Daughters is a Charlotte hospitality house. Women across generations
-                gather around one table for real conversation, and heirloom table goods carry that
-                welcome home.
-              </p>
-              <p className="hand hero-hand">We Saved You a Seat.</p>
+              <p className="eyebrow">DEEPLY WELL DAUGHTERS, LLC</p>
+              <h1>A long table. Good company. A feeling that follows you home.</h1>
+              <div className="hero-body">
+                <p>You know those evenings when the conversation is so good, nobody&apos;s in a hurry to leave?</p>
+                <p>We&apos;re making more room for those.</p>
+                <p>Women across generations. Conversation worth lingering over.</p>
+                <p>A beautifully set place. A little heirloom gift to take home.</p>
+              </div>
+              <p className="hand hero-hand"><strong>We Saved You a Seat.</strong></p>
               <div className="hero-actions">
                 <a className="btn" href="#waitlist">Save Your Seat</a>
                 <a className="text-link" href="#garden">Meet Abigail&apos;s Garden</a>
