@@ -1,6 +1,6 @@
 # Deeply Well Daughters, LLC
 
-Landing page for Deeply Well Daughters, LLC in Charlotte, North Carolina, with a waitlist and pre-order interest form for Abigail's Garden — The Summer Salon, the Gathering Graces table book, and Say Grace Heirloom Gifts.
+Landing page for Deeply Well Daughters, LLC in Charlotte, North Carolina. The house presents Say Grace — Dinner by Invitation and Abigail's Garden — The Summer Salon. The waitlist currently saves seats for Say Grace — Dinner by Invitation only.
 
 ## Local development
 

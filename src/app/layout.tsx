@@ -26,7 +26,7 @@ const hand = localFont({
 export const metadata: Metadata = {
   title: "Deeply Well Daughters, LLC · Charlotte",
   description:
-    "Deeply Well Daughters, LLC gathers women across generations in Charlotte through Say Grace dinners by invitation and Abigail's Garden summer salons, with Gathering Graces and a little heirloom gift to take home.",
+    "Deeply Well Daughters, LLC presents Say Grace — Dinner by Invitation and Abigail's Garden — The Summer Salon in Charlotte, North Carolina.",
 };
 
 export default function RootLayout({

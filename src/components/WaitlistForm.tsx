@@ -1,14 +1,7 @@
 "use client";
 
-import { FormEvent, useEffect, useMemo, useState } from "react";
-import { useSearchParams } from "next/navigation";
-import { INTERESTS, type InterestId } from "@/lib/interests";
-
-function interestsFromQuery(interest: string | null): InterestId[] {
-  if (interest === "garden" || interest === "book" || interest === "merch") return [interest];
-  if (interest === "saygrace") return ["book"];
-  return [];
-}
+import { FormEvent, useState } from "react";
+import { DEFAULT_WAITLIST_INTERESTS, SAY_GRACE_INTEREST } from "@/lib/interests";
 
 export function WaitlistForm() {
   const [fullName, setFullName] = useState("");
@@ -16,39 +9,26 @@ export function WaitlistForm() {
   const [city, setCity] = useState("");
   const [note, setNote] = useState("");
   const [company, setCompany] = useState("");
-  const [interests, setInterests] = useState<InterestId[]>([]);
   const [error, setError] = useState("");
   const [pending, setPending] = useState(false);
   const [saved, setSaved] = useState(false);
-  const searchParams = useSearchParams();
-  const interestParam = searchParams.get("interest");
-
-  useEffect(() => {
-    const next = interestsFromQuery(interestParam);
-    if (next.length > 0) setInterests(next);
-  }, [interestParam]);
-
-  const selected = useMemo(() => new Set(interests), [interests]);
-
-  function toggle(id: InterestId) {
-    setInterests((current) =>
-      current.includes(id) ? current.filter((item) => item !== id) : [...current, id],
-    );
-  }
 
   async function onSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     setError("");
-    if (interests.length === 0) {
-      setError("Please choose at least one way to join the table.");
-      return;
-    }
     setPending(true);
     try {
       const response = await fetch("/api/waitlist", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ fullName, email, city, interests, note, company }),
+        body: JSON.stringify({
+          fullName,
+          email,
+          city,
+          interests: DEFAULT_WAITLIST_INTERESTS,
+          note,
+          company,
+        }),
       });
       const payload = (await response.json()) as { error?: string; message?: string };
       if (!response.ok) {
@@ -67,13 +47,16 @@ export function WaitlistForm() {
     return (
       <div className="confirm" role="status">
         <p className="hand">We saved your seat.</p>
-        <p>Thank you for writing. We will be in touch as Say Grace and Abigail&apos;s Garden open.</p>
+        <p>Thank you for writing. We will be in touch as Say Grace — Dinner by Invitation opens.</p>
       </div>
     );
   }
 
   return (
     <form className="wait-form" onSubmit={onSubmit} noValidate>
+      <p className="wait-interest">
+        Saving a seat for <strong>{SAY_GRACE_INTEREST.label}</strong>
+      </p>
       <div className="field">
         <label htmlFor="fullName">Full name</label>
         <input
@@ -108,21 +91,6 @@ export function WaitlistForm() {
           onChange={(event) => setCity(event.target.value)}
         />
       </div>
-      <fieldset className="field interests">
-        <legend>I would like to hear about</legend>
-        {INTERESTS.map((item) => (
-          <label key={item.id} className="check">
-            <input
-              type="checkbox"
-              name="interests"
-              value={item.id}
-              checked={selected.has(item.id)}
-              onChange={() => toggle(item.id)}
-            />
-            <span>{item.label}</span>
-          </label>
-        ))}
-      </fieldset>
       <div className="field">
         <label htmlFor="note">What brings you to the table?</label>
         <textarea
@@ -149,7 +117,7 @@ export function WaitlistForm() {
       <button className="btn" type="submit" disabled={pending}>
         {pending ? "Saving your seat…" : "Save Your Seat"}
       </button>
-      <p className="fine">This is an invitation and pre-order interest list. No payment is taken here.</p>
+      <p className="fine">This is an invitation list for Say Grace — Dinner by Invitation. No payment is taken here.</p>
     </form>
   );
 }

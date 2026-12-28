@@ -28,7 +28,7 @@ export function SignupsTable({ rows }: { rows: SignupRecord[] }) {
       <div className="admin-toolbar">
         <div>
           <p className="eyebrow">Signup list</p>
-          <h1>Waitlist and pre-order interest</h1>
+          <h1>Say Grace — Dinner by Invitation</h1>
           <p>{rows.length === 1 ? "1 name saved" : `${rows.length} names saved`}</p>
         </div>
         <div className="admin-actions">
