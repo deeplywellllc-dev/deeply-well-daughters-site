@@ -24,9 +24,9 @@ const hand = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "Deeply Well Daughters · Charlotte",
+  title: "Deeply Well Daughters, LLC · Charlotte",
   description:
-    "Deeply Well Daughters, LLC is a Charlotte hospitality house gathering women across generations around one unhurried table, with Say Grace table goods to bring that warmth home.",
+    "Deeply Well Daughters, LLC gathers women across generations in Charlotte through Say Grace dinners by invitation and Abigail's Garden summer salons, with Gathering Graces and a little heirloom gift to take home.",
 };
 
 export default function RootLayout({
@@ -37,7 +37,7 @@ export default function RootLayout({
   return (
     <html lang="en" data-scroll-behavior="smooth">
       <head>
-        <meta property="og:title" content="Deeply Well Daughters" />
+        <meta property="og:title" content="Deeply Well Daughters, LLC" />
         <meta property="og:image" content="/og.jpg" />
         <meta property="og:image:type" content="image/jpeg" />
         <meta property="og:image:width" content="1200" />
