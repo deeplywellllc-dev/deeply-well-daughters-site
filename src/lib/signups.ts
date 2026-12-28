@@ -1,6 +1,6 @@
 import { randomUUID } from "node:crypto";
 import { sql } from "@/lib/db";
-import { INTERESTS, isInterestId, type InterestId } from "@/lib/interests";
+import { DEFAULT_WAITLIST_INTERESTS, INTERESTS, isInterestId, type InterestId } from "@/lib/interests";
 
 export type SignupRecord = {
   id: string;
@@ -32,7 +32,6 @@ export function parseSignup(body: unknown): { ok: true; value: SignupInput } | {
   const email = typeof data.email === "string" ? data.email.trim().toLowerCase() : "";
   const city = typeof data.city === "string" ? data.city.trim().replace(/\s+/g, " ") : "";
   const note = typeof data.note === "string" ? data.note.trim() : "";
-  const rawInterests = Array.isArray(data.interests) ? data.interests : [];
 
   if (fullName.length < 2 || fullName.length > 120) {
     return { ok: false, error: "Please enter your full name." };
@@ -47,15 +46,9 @@ export function parseSignup(body: unknown): { ok: true; value: SignupInput } | {
     return { ok: false, error: "Please keep your note under 1,000 characters." };
   }
 
-  const interests = [...new Set(rawInterests.filter((item): item is string => typeof item === "string"))]
-    .filter(isInterestId);
-  if (interests.length === 0) {
-    return { ok: false, error: "Please choose at least one way to join the table." };
-  }
-
   return {
     ok: true,
-    value: { fullName, email, city, interests, note },
+    value: { fullName, email, city, interests: DEFAULT_WAITLIST_INTERESTS, note },
   };
 }
 
