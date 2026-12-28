@@ -53,7 +53,7 @@ export default function HomePage() {
               dinner is for you. At Say Grace, nobody&apos;s pitching and nobody&apos;s working the
               room. Plenty to share. Room to breathe.
             </p>
-            <p>The evening continues with the Graceful Gatherings table book.</p>
+            <p>The evening continues with the Gathering Graces table book.</p>
           </div>
         </section>
 
