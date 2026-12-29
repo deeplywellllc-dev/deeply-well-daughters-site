@@ -40,7 +40,7 @@ export default function HomePage() {
                 <a className="btn" href="#waitlist">Save Your Seat</a>
               </div>
               <div className="hero-invite" id="how-it-works">
-                <p>Leave your name and email below. You don&apos;t need an invitation to join the waitlist.</p>
+                <p>Tap the button to leave your name and email. You don&apos;t need an invitation to join the waitlist.</p>
                 <p>Watch your inbox. We&apos;ll write when a seat at the table is ready.</p>
               </div>
               <div className="hero-story">
@@ -50,8 +50,7 @@ export default function HomePage() {
                   restaurant. Brandi was building a brilliant nonprofit, Joy was building a beautiful blended family, and
                   I was rebuilding my life.
                 </p>
-                <p>Years later, Rebecca and Audrey gave me another chance to share conversations with women in different stages of life.</p>
-                <p>Those conversations inspired me to set this table.</p>
+                <p>Years later, conversations with Rebecca and Audrey on &quot;the front porch&quot; inspired me to set this table.</p>
                 <p>You think other women are too busy? Don&apos;t worry, we&apos;ll do the asking. We set each table by hand, mixing ages and life experiences, so all you have to do is save a seat.</p>
               </div>
               <div className="hero-actions">
