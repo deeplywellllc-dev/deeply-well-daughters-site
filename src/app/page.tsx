@@ -18,9 +18,9 @@ export default function HomePage() {
               <h1>Say Grace — A Dinner Invitation</h1>
               <div className="hero-body">
                 <p>
-                  Delicious conversation at a place you&apos;ve been wanting to try. A beautiful place
-                  setting. One long table hosted for women across generations. With a handcrafted
-                  gift.
+                  Delicious conversation at a place you&apos;ve been wanting to try. One long table
+                  hosted for women at unique ages and stages of life. A question you lean over the
+                  beautiful place setting to ask. A handcrafted gift and warm hugs to take home.
                 </p>
                 <p>
                   You know those evenings when the company is so good, nobody&apos;s in a hurry to
