@@ -46,7 +46,7 @@ export default function HomePage() {
               <div className="hero-story">
                 <h2>We were never meant to figure it out alone.</h2>
                 <p>
-                  It started around a conference room table. Brandi, Joy, me, and an order from our favorite Ethiopian
+                  It started around a conference room table with Brandi, Joy, and an order from our favorite Ethiopian
                   restaurant. Brandi was building a brilliant nonprofit, Joy was building a beautiful blended family, and
                   I was rebuilding my life.
                 </p>
