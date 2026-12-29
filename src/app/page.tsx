@@ -24,7 +24,7 @@ export default function HomePage() {
                 </p>
                 <p>
                   You know those evenings when the company is so good, nobody&apos;s in a hurry to
-                  leave? And the feeling of generosity follows you home.
+                  leave?
                 </p>
               </div>
               <p className="hand hero-hand"><strong>We Saved You a Seat.</strong></p>
