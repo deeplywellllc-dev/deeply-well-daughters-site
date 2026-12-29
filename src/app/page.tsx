@@ -24,22 +24,50 @@ export default function HomePage() {
             <div className="hero-copy">
               <p className="eyebrow">Deeply Well Daughters, LLC presents: Say Grace and Gathering Graces</p>
               <h1>Say Grace — A Dinner Invitation</h1>
+              <p className="hero-lead">
+                The most delicious conversation of your life might be across from a woman twice your age. Or half of it.
+              </p>
               <div className="hero-body">
+                <p>But we&apos;re rarely at the same table. So I&apos;m setting one.</p>
                 <p>
-                  Delicious conversation at a place you&apos;ve been wanting to try. One long table
-                  hosted for women at unique ages and stages of life. A question you lean over the
-                  beautiful place setting to ask. A handcrafted gift and warm hugs to take home.
+                  One long table hosted for women at unique ages and stages of life. And a question you lean over the
+                  beautiful place setting to answer.
                 </p>
-                <p>
-                  You know those evenings when the company is so good, nobody&apos;s in a hurry to
-                  leave?
-                </p>
+                <p>Nothing to prove. Plenty to share. Room to breathe.</p>
+                <p>No name tags. No elevator pitch. No stage.</p>
               </div>
-              <p className="hand hero-hand"><strong>We Saved You a Seat.</strong></p>
               <div className="hero-actions">
                 <a className="btn" href="#waitlist">Save Your Seat</a>
               </div>
-              <p className="fine hero-fine">Join the waitlist for Charlotte. No payment is taken here.</p>
+              <div className="hero-invite" id="how-it-works">
+                <p>Tap the button to leave your name and email. You don&apos;t need an invitation to join the waitlist.</p>
+                <p>Watch your inbox. We&apos;ll write when a seat at the table is ready.</p>
+              </div>
+              <div className="hero-story">
+                <h2>We were never meant to figure it out alone.</h2>
+                <p>
+                  It started around a conference room table with Brandi, Joy, and an order from our favorite Ethiopian
+                  restaurant. Brandi was building a brilliant nonprofit, Joy was building a beautiful blended family, and
+                  I was rebuilding my life.
+                </p>
+                <p>Years later, conversations with Rebecca and Audrey on &quot;the front porch&quot; inspired me to set this table.</p>
+                <p>You think other women are too busy? Don&apos;t worry, we&apos;ll do the asking. We set each table by hand, mixing ages and life experiences, so all you have to do is save a seat.</p>
+              </div>
+              <div className="hero-actions">
+                <a className="btn" href="#waitlist">Save a Seat at the table</a>
+              </div>
+              <div className="hero-story hero-close">
+                <h2>Gathering Graces</h2>
+                <p>
+                  The evening continues with Gathering Graces, our handcrafted linen-and-gold-foil table book, and every
+                  purchase helps save a seat for another woman. You&apos;ll go home with a handcrafted gift and warm hugs.
+                </p>
+                <p className="hand hero-hand">We saved you a seat.</p>
+                <p>
+                  Your host is Risa R. Murray, MBA, Founder and CEO of Deeply Well Daughters, LLC, in Charlotte, North
+                  Carolina.
+                </p>
+              </div>
             </div>
             <figure className="hero-figure hero-table">
               <Image
@@ -51,39 +79,6 @@ export default function HomePage() {
               />
               <figcaption>Say Grace</figcaption>
             </figure>
-          </div>
-        </section>
-
-        <section className="section section-linen" id="experience">
-          <div className="wrap experience">
-            <p>
-              If you&apos;ve ever left a mixer promising yourself you&apos;d stay on the couch next time, this
-              dinner is for you. At Say Grace, nobody&apos;s pitching and nobody&apos;s working the
-              room. Plenty to share. Room to breathe.
-            </p>
-            <p>
-              The evening continues with Gathering Graces, our handcrafted linen-and-gold-foil table
-              book. Every purchase helps save a seat for another woman.
-            </p>
-          </div>
-        </section>
-
-        <section className="section" id="how-it-works">
-          <div className="wrap how-it-works">
-            <h2>How to get your invitation</h2>
-            <ol className="steps">
-              <li>1. Save Your Seat. Leave your name and email below. You don&apos;t need an invitation to join the waitlist.</li>
-              <li>2. Watch your inbox. We&apos;ll write when a seat at the table is ready.</li>
-            </ol>
-          </div>
-        </section>
-
-        <section className="section section-host" id="host">
-          <div className="wrap host">
-            <p>
-              Your host is Risa R. Murray, MBA, Founder and CEO of Deeply Well Daughters, LLC, in
-              Charlotte, North Carolina.
-            </p>
           </div>
         </section>
 

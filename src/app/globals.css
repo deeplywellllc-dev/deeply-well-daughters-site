@@ -151,23 +151,66 @@ p { margin: 0 0 1rem; }
   line-height: 1.12;
 }
 
-.hero-body {
+.hero-lead {
+  max-width: 38rem;
+  margin: 0.2rem 0 1.15rem;
+  font-family: var(--font-serif), "Cormorant Garamond", serif;
+  font-size: clamp(1.55rem, 2.6vw, 2.05rem);
+  font-weight: 600;
+  line-height: 1.28;
+  letter-spacing: -0.02em;
+  color: var(--green-deep);
+}
+
+.hero-body,
+.hero-invite,
+.hero-story,
+.hero-close {
   max-width: 38rem;
 }
 
-.hero-body p {
+.hero-body p,
+.hero-invite p,
+.hero-story p,
+.hero-close p {
   font-size: 1.15rem;
-  margin: 0 0 0.7rem;
+  margin: 0 0 0.85rem;
 }
 
-.hero-body p:last-child { margin-bottom: 1rem; }
+.hero-body p:last-child,
+.hero-invite p:last-child,
+.hero-story p:last-child { margin-bottom: 0; }
+
+.hero-invite { margin-top: 1.35rem; }
+
+.hero-story { margin-top: 2.4rem; }
+
+.hero-close { margin-top: 2.4rem; }
+
+.hero-story h2 {
+  font-size: clamp(1.7rem, 2.6vw, 2.15rem);
+  line-height: 1.2;
+  margin: 0 0 0.85rem;
+  color: var(--green-deep);
+}
+
+.hero-invite { scroll-margin-top: 92px; }
+
+.hero-actions { margin-top: 1.35rem; }
+
+.hero-close .hero-hand {
+  margin: 1.1rem 0 1rem;
+  font-size: clamp(2rem, 3.4vw, 2.45rem);
+}
+
+.hero-close p:last-child { margin-bottom: 0; }
 
 .hero-grid, .split, .wait-grid, .product-grid {
   display: grid;
   gap: 2rem;
 }
 
-.hero-grid { grid-template-columns: 1.05fr 0.95fr; align-items: center; }
+.hero-grid { grid-template-columns: 1.05fr 0.95fr; align-items: start; }
 .split, .wait-grid, .product-grid { grid-template-columns: 1fr 1fr; }
 
 .hand {
@@ -206,6 +249,13 @@ p { margin: 0 0 1rem; }
   padding: 0.7rem;
   background:
     linear-gradient(180deg, rgba(255, 252, 247, 0.96), rgba(239, 228, 210, 0.72));
+}
+
+@media (min-width: 861px) {
+  .hero-table {
+    position: sticky;
+    top: 108px;
+  }
 }
 
 .hero-table img {
@@ -421,6 +471,15 @@ th { font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; colo
   .hero { padding-top: 2.2rem; }
   h1 { font-size: 2.7rem; }
   .hero h1 { font-size: 2.35rem; }
-  .hero-body p { font-size: 1.05rem; }
+  .hero-lead { font-size: 1.5rem; }
+  .hero-story,
+  .hero-close { margin-top: 2rem; }
+  .hero-story h2 { font-size: 1.6rem; }
+  .hero-body p,
+  .hero-invite p,
+  .hero-story p,
+  .hero-close p { font-size: 1.05rem; }
   .hero-actions { flex-wrap: wrap; justify-content: flex-start; }
+  .hero-actions .btn { white-space: normal; }
+  .hero-invite { scroll-margin-top: 168px; }
 }
