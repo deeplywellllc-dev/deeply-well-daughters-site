@@ -44,13 +44,14 @@ export default function HomePage() {
                 <p>Watch your inbox. We&apos;ll write when a seat at the table is ready.</p>
               </div>
               <div className="hero-story">
+                <h2>We were never meant to figure it out alone.</h2>
                 <p>
-                  It started at the conference room table with Joy, Brandi, and me, and an order from our favorite
-                  Ethiopian or Thai food restaurant. Brandi was building a brilliant nonprofit, Joy was building a
-                  beautiful blended family, and I was rebuilding my life.
+                  It started around a conference room table. Brandi, Joy, me, and an order from our favorite Ethiopian
+                  restaurant. Brandi was building a brilliant nonprofit, Joy was building a beautiful blended family, and
+                  I was rebuilding my life.
                 </p>
                 <p>Years later, it was Rebecca and Audrey. Different women, different seasons of life.</p>
-                <p>These women have become friends I do life with. We were never meant to figure it out alone.</p>
+                <p>These women have become friends I do life with.</p>
               </div>
               <div className="hero-actions">
                 <a className="btn" href="#waitlist">Save a Seat at the table</a>

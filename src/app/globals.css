@@ -182,8 +182,16 @@ p { margin: 0 0 1rem; }
 .hero-story p:last-child { margin-bottom: 0; }
 
 .hero-invite,
-.hero-story,
 .hero-close { margin-top: 1.35rem; }
+
+.hero-story { margin-top: 2.4rem; }
+
+.hero-story h2 {
+  font-size: clamp(1.7rem, 2.6vw, 2.15rem);
+  line-height: 1.2;
+  margin: 0 0 0.85rem;
+  color: var(--green-deep);
+}
 
 .hero-invite { scroll-margin-top: 92px; }
 
@@ -463,6 +471,8 @@ th { font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; colo
   h1 { font-size: 2.7rem; }
   .hero h1 { font-size: 2.35rem; }
   .hero-lead { font-size: 1.5rem; }
+  .hero-story { margin-top: 2rem; }
+  .hero-story h2 { font-size: 1.6rem; }
   .hero-body p,
   .hero-invite p,
   .hero-story p,
