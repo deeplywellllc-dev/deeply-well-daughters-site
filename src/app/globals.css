@@ -309,6 +309,11 @@ p { margin: 0 0 1rem; }
   line-height: 1.12;
 }
 
+.salon-copy {
+  max-width: 42rem;
+  margin-inline: auto;
+}
+
 .salon-note {
   margin-top: 1.4rem;
   font-family: var(--font-serif), serif;

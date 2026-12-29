@@ -1,8 +1,16 @@
+import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
 import { WaitlistForm } from "@/components/WaitlistForm";
+
+const HOME_DESCRIPTION =
+  "Delicious conversation around one long table in Charlotte. Say Grace — A Dinner Invitation, presented by Deeply Well Daughters, LLC.";
+
+export const metadata: Metadata = {
+  description: HOME_DESCRIPTION,
+};
 
 export default function HomePage() {
   return (
@@ -55,7 +63,7 @@ export default function HomePage() {
             </p>
             <p>
               The evening continues with Gathering Graces, our handcrafted linen-and-gold-foil table
-              book.
+              book. Every purchase helps save a seat for another woman.
             </p>
           </div>
         </section>
@@ -88,10 +96,6 @@ export default function HomePage() {
                 <dd>In Charlotte, North Carolina. Our first table dates will go to the waitlist first.</dd>
               </div>
               <div>
-                <dt>Can I come on my own?</dt>
-                <dd>Yes—come solo. You are welcome on your own.</dd>
-              </div>
-              <div>
                 <dt>How much does dinner cost?</dt>
                 <dd>No payment is taken when you join the waitlist. Full details and pricing go out with your invitation.</dd>
               </div>
@@ -102,7 +106,7 @@ export default function HomePage() {
               <div>
                 <dt>What about Summer Salons?</dt>
                 <dd>
-                  Summer Salons are seasonal gatherings for women across generations coming Summer 2027.{" "}
+                  Summer Salons are seasonal gatherings and reciprocity circles for new educators and aspiring entrepreneurs, coming Summer 2027.{" "}
                   <Link className="text-link" href="/summer-salons">Visit Summer Salons</Link>
                 </dd>
               </div>
