@@ -50,10 +50,9 @@ export default function HomePage() {
                   restaurant. Brandi was building a brilliant nonprofit, Joy was building a beautiful blended family, and
                   I was rebuilding my life.
                 </p>
-                <p>Years later, it was another table, with Rebecca and Audrey. Different women, different seasons of life.</p>
-                <p>Each time, there was a seat for me.</p>
-                <p>You don&apos;t have to do the asking. We will.</p>
-                <p>We set each table by hand, mixing ages and life experiences.</p>
+                <p>Years later, Rebecca and Audrey gave me another chance to share conversations with women in different stages of life.</p>
+                <p>Those conversations inspired me to set this table.</p>
+                <p>You think other women are too busy? Don&apos;t worry, we&apos;ll do the asking. We set each table by hand, mixing ages and life experiences, so all you have to do is save a seat.</p>
               </div>
               <div className="hero-actions">
                 <a className="btn" href="#waitlist">Save a Seat at the table</a>
@@ -61,10 +60,9 @@ export default function HomePage() {
               <div className="hero-story hero-close">
                 <h2>Gathering Graces</h2>
                 <p>
-                  The evening continues with Gathering Graces, our handcrafted linen-and-gold-foil table book. Every
-                  purchase helps save a seat for another woman.
+                  The evening continues with Gathering Graces, our handcrafted linen-and-gold-foil table book, and every
+                  purchase helps save a seat for another woman. You&apos;ll go home with a handcrafted gift and warm hugs.
                 </p>
-                <p>A handcrafted gift and warm hugs to take home.</p>
                 <p className="hand hero-hand">We saved you a seat.</p>
                 <p>
                   Your host is Risa R. Murray, MBA, Founder and CEO of Deeply Well Daughters, LLC, in Charlotte, North
