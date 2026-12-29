@@ -102,7 +102,7 @@ export default function HomePage() {
               <div>
                 <dt>What about Summer Salons?</dt>
                 <dd>
-                  Summer Salons are seasonal intergenerational gatherings coming Summer 2027.{" "}
+                  Summer Salons are seasonal gatherings for women across generations coming Summer 2027.{" "}
                   <Link className="text-link" href="/summer-salons">Visit Summer Salons</Link>
                 </dd>
               </div>
