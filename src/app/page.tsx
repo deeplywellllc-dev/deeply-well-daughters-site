@@ -50,15 +50,16 @@ export default function HomePage() {
                   restaurant. Brandi was building a brilliant nonprofit, Joy was building a beautiful blended family, and
                   I was rebuilding my life.
                 </p>
-                <p>Years later, it was Rebecca and Audrey. Different women, different seasons of life.</p>
-                <p>These women have become friends I do life with.</p>
+                <p>Years later, it was another table, with Rebecca and Audrey. Different women, different seasons of life.</p>
+                <p>Each time, there was a seat for me.</p>
+                <p>You don&apos;t have to do the asking. We will.</p>
+                <p>We set each table by hand, mixing ages and life experiences.</p>
               </div>
               <div className="hero-actions">
                 <a className="btn" href="#waitlist">Save a Seat at the table</a>
               </div>
-              <div className="hero-close">
-                <p>You don&apos;t have to do the asking. We will.</p>
-                <p>We set each table by hand, mixing ages and life experiences.</p>
+              <div className="hero-story hero-close">
+                <h2>Gathering Graces</h2>
                 <p>
                   The evening continues with Gathering Graces, our handcrafted linen-and-gold-foil table book. Every
                   purchase helps save a seat for another woman.
