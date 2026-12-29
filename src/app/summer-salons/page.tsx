@@ -5,7 +5,7 @@ import { SiteHeader } from "@/components/SiteHeader";
 export const metadata: Metadata = {
   title: "Summer Salons · Deeply Well Daughters, LLC",
   description:
-    "Summer Salons from Deeply Well Daughters, LLC. Coming Summer 2027 in Charlotte, North Carolina. Seasonal intergenerational gatherings for women across generations around one unhurried table.",
+    "Summer Salons from Deeply Well Daughters, LLC. Coming Summer 2027 in Charlotte, North Carolina. Seasonal gatherings for women across generations around one unhurried table.",
 };
 
 export default function SummerSalonsPage() {
@@ -21,7 +21,7 @@ export default function SummerSalonsPage() {
               <p className="eyebrow">Coming Summer 2027</p>
               <h1>Summer Salons</h1>
               <p>
-                Summer Salons are seasonal intergenerational gatherings from Deeply Well Daughters,
+                Summer Salons are seasonal gatherings from Deeply Well Daughters,
                 LLC, launching in summer 2027.
               </p>
               <p>
