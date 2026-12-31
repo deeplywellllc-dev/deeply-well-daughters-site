@@ -2,10 +2,19 @@ import type { Metadata } from "next";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
 
+const TITLE = "Summer Salons · Deeply Well Daughters, LLC";
+const DESCRIPTION =
+  "Seasonal gatherings and reciprocity circles for new educators and aspiring entrepreneurs.";
+
 export const metadata: Metadata = {
-  title: "Summer Salons · Deeply Well Daughters, LLC",
-  description:
-    "Seasonal gatherings and reciprocity circles for new educators and aspiring entrepreneurs.",
+  title: TITLE,
+  description: DESCRIPTION,
+  alternates: { canonical: "/summer-salons" },
+  openGraph: {
+    title: TITLE,
+    description: DESCRIPTION,
+    url: "/summer-salons",
+  },
 };
 
 export default function SummerSalonsPage() {

@@ -23,7 +23,7 @@ export async function POST(request: Request) {
   if (body && typeof body === "object" && "company" in body) {
     const honeypot = (body as { company?: unknown }).company;
     if (typeof honeypot === "string" && honeypot.trim() !== "") {
-      return NextResponse.json({ ok: true, message: "We saved your seat." });
+      return NextResponse.json({ ok: true, message: "You're on the list, Daughter." });
     }
   }
 
@@ -33,10 +33,13 @@ export async function POST(request: Request) {
   }
 
   try {
-    await upsertSignup(parsed.value);
+    const saved = await upsertSignup(parsed.value);
+    return NextResponse.json({
+      ok: true,
+      message: "You're on the list, Daughter.",
+      followUpToken: saved.followUpToken,
+    });
   } catch {
-    return NextResponse.json({ error: "We could not save your seat just now. Please try again." }, { status: 500 });
+    return NextResponse.json({ error: "We could not save your place just now. Please try again." }, { status: 500 });
   }
-
-  return NextResponse.json({ ok: true, message: "We saved your seat." });
 }

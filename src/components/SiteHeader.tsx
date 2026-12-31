@@ -1,14 +1,12 @@
 import Link from "next/link";
+import { waitlistHref } from "@/lib/site";
 
 type SiteHeaderProps = {
-  current?: "home" | "salons";
+  current?: "home" | "say-grace" | "membership" | "story" | "salons";
 };
 
 export function SiteHeader({ current = "home" }: SiteHeaderProps) {
   const onHome = current === "home";
-  const sayGraceHref = onHome ? "#say-grace" : "/#say-grace";
-  const howItWorksHref = onHome ? "#how-it-works" : "/#how-it-works";
-  const waitlistHref = onHome ? "#waitlist" : "/#waitlist";
 
   return (
     <header className="site-header">
@@ -18,18 +16,20 @@ export function SiteHeader({ current = "home" }: SiteHeaderProps) {
           <span className="brand-place">presents Say Grace and Summer Salons</span>
         </Link>
         <nav className="nav" aria-label="Primary">
-          <Link href={sayGraceHref} aria-current={onHome ? "page" : undefined}>
+          <Link href="/say-grace" aria-current={current === "say-grace" ? "page" : undefined}>
             Say Grace
           </Link>
-          <Link
-            href="/summer-salons"
-            aria-current={current === "salons" ? "page" : undefined}
-          >
+          <Link href="/membership" aria-current={current === "membership" ? "page" : undefined}>
+            Membership
+          </Link>
+          <Link href="/risa-story" aria-current={current === "story" ? "page" : undefined}>
+            Risa&apos;s Story
+          </Link>
+          <Link href="/summer-salons" aria-current={current === "salons" ? "page" : undefined}>
             Summer Salons
           </Link>
-          <Link href={howItWorksHref}>How It Works</Link>
-          <Link className="btn btn-small" href={waitlistHref}>
-            Save Your Seat
+          <Link className="btn btn-small" href={waitlistHref(onHome)}>
+            Join the Waitlist
           </Link>
         </nav>
       </div>

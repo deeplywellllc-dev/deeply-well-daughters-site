@@ -1,21 +1,27 @@
 "use client";
 
 import { FormEvent, useState } from "react";
-import { DEFAULT_WAITLIST_INTERESTS, SAY_GRACE_INTEREST } from "@/lib/interests";
+import {
+  AGE_RANGES,
+  CONVERSATION_CHOICES,
+  CONVERSATION_OTHER,
+} from "@/lib/waitlist-options";
+
+type Step = "form" | "follow-up" | "done";
 
 export function WaitlistForm() {
   const [fullName, setFullName] = useState("");
   const [email, setEmail] = useState("");
   const [city, setCity] = useState("");
-  const [age, setAge] = useState("");
-  const [conversationTopics, setConversationTopics] = useState("");
-  const [friendEmail, setFriendEmail] = useState("");
-  const [dietaryPreferences, setDietaryPreferences] = useState("");
-  const [note, setNote] = useState("");
+  const [ageRange, setAgeRange] = useState("");
   const [company, setCompany] = useState("");
+  const [dietaryPreferences, setDietaryPreferences] = useState("");
+  const [conversationChoice, setConversationChoice] = useState("");
+  const [conversationOther, setConversationOther] = useState("");
+  const [followUpToken, setFollowUpToken] = useState("");
   const [error, setError] = useState("");
   const [pending, setPending] = useState(false);
-  const [saved, setSaved] = useState(false);
+  const [step, setStep] = useState<Step>("form");
 
   async function onSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -29,42 +35,122 @@ export function WaitlistForm() {
           fullName,
           email,
           city,
-          age,
-          conversationTopics,
-          friendEmail,
-          dietaryPreferences,
-          interests: DEFAULT_WAITLIST_INTERESTS,
-          note,
+          ageRange,
           company,
         }),
       });
-      const payload = (await response.json()) as { error?: string; message?: string };
+      const payload = (await response.json()) as { error?: string; followUpToken?: string };
       if (!response.ok) {
-        setError(payload.error || "We could not save your seat just now. Please try again.");
+        setError(payload.error || "We could not save your place just now. Please try again.");
         return;
       }
-      setSaved(true);
+      setFollowUpToken(payload.followUpToken ?? "");
+      setStep(payload.followUpToken ? "follow-up" : "done");
     } catch {
-      setError("We could not save your seat just now. Please try again.");
+      setError("We could not save your place just now. Please try again.");
     } finally {
       setPending(false);
     }
   }
 
-  if (saved) {
+  async function onFollowUp(event: FormEvent<HTMLFormElement>) {
+    event.preventDefault();
+    setError("");
+    setPending(true);
+    try {
+      const response = await fetch("/api/waitlist/follow-up", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          token: followUpToken,
+          dietaryPreferences,
+          conversationChoice,
+          conversationOther,
+        }),
+      });
+      const payload = (await response.json()) as { error?: string };
+      if (!response.ok) {
+        setError(payload.error || "We could not save those notes just now. Please try again.");
+        return;
+      }
+      setStep("done");
+    } catch {
+      setError("We could not save those notes just now. Please try again.");
+    } finally {
+      setPending(false);
+    }
+  }
+
+  if (step !== "form") {
     return (
       <div className="confirm" role="status">
-        <p className="hand">We saved your seat.</p>
-        <p>Thank you for writing. We will be in touch as Say Grace — A Dinner Invitation opens.</p>
+        <p className="confirm-title">You&apos;re on the list, Daughter.</p>
+        <p>Welcome to Deeply Well Daughters. Watch your inbox, because a note from me is on its way.</p>
+        {step === "follow-up" ? (
+          <form className="follow-up" onSubmit={onFollowUp}>
+            <h3>Help us set your place at the table</h3>
+            <div className="field">
+              <label htmlFor="dietaryPreferences">
+                Any dietary preferences? <span className="optional">optional</span>
+              </label>
+              <input
+                id="dietaryPreferences"
+                name="dietaryPreferences"
+                autoComplete="off"
+                maxLength={500}
+                value={dietaryPreferences}
+                onChange={(event) => setDietaryPreferences(event.target.value)}
+              />
+            </div>
+            <div className="field">
+              <label htmlFor="conversationChoice">
+                What&apos;s one conversation you&apos;d love to have with a woman in a different stage of life?{" "}
+                <span className="optional">optional</span>
+              </label>
+              <select
+                id="conversationChoice"
+                name="conversationChoice"
+                value={conversationChoice}
+                onChange={(event) => setConversationChoice(event.target.value)}
+              >
+                <option value="">Choose a conversation</option>
+                {CONVERSATION_CHOICES.map((choice) => (
+                  <option key={choice} value={choice}>
+                    {choice}
+                  </option>
+                ))}
+              </select>
+            </div>
+            {conversationChoice === CONVERSATION_OTHER ? (
+              <div className="field">
+                <label htmlFor="conversationOther">Tell us</label>
+                <textarea
+                  id="conversationOther"
+                  name="conversationOther"
+                  rows={3}
+                  maxLength={1000}
+                  value={conversationOther}
+                  onChange={(event) => setConversationOther(event.target.value)}
+                />
+              </div>
+            ) : null}
+            {error ? <p className="form-error" role="alert">{error}</p> : null}
+            <div className="follow-up-actions">
+              <button className="btn" type="submit" disabled={pending}>
+                {pending ? "Saving…" : "Save these notes"}
+              </button>
+              <button className="btn btn-ghost" type="button" onClick={() => setStep("done")} disabled={pending}>
+                Skip
+              </button>
+            </div>
+          </form>
+        ) : null}
       </div>
     );
   }
 
   return (
     <form className="wait-form" onSubmit={onSubmit} noValidate>
-      <p className="wait-interest">
-        Saving a seat for <strong>{SAY_GRACE_INTEREST.label}</strong>
-      </p>
       <div className="form-row">
         <div className="field">
           <label htmlFor="fullName">Full name</label>
@@ -98,79 +184,28 @@ export function WaitlistForm() {
             name="city"
             autoComplete="address-level2"
             placeholder="Charlotte, NC"
+            required
             value={city}
             onChange={(event) => setCity(event.target.value)}
           />
         </div>
         <div className="field">
-          <label htmlFor="age">
-            Age <span className="optional">optional</span>
-          </label>
-          <input
-            id="age"
-            name="age"
-            inputMode="numeric"
-            autoComplete="off"
-            maxLength={40}
-            value={age}
-            onChange={(event) => setAge(event.target.value)}
-          />
+          <label htmlFor="ageRange">Age range</label>
+          <select
+            id="ageRange"
+            name="ageRange"
+            required
+            value={ageRange}
+            onChange={(event) => setAgeRange(event.target.value)}
+          >
+            <option value="">Choose an age range</option>
+            {AGE_RANGES.map((range) => (
+              <option key={range} value={range}>
+                {range}
+              </option>
+            ))}
+          </select>
         </div>
-      </div>
-      <div className="form-row">
-        <div className="field">
-          <label htmlFor="friendEmail">
-            Would you like to invite a friend? (Her email){" "}
-            <span className="optional">optional</span>
-          </label>
-          <input
-            id="friendEmail"
-            name="friendEmail"
-            type="email"
-            autoComplete="off"
-            maxLength={160}
-            value={friendEmail}
-            onChange={(event) => setFriendEmail(event.target.value)}
-          />
-        </div>
-        <div className="field">
-          <label htmlFor="dietaryPreferences">
-            Dietary preferences <span className="optional">optional</span>
-          </label>
-          <input
-            id="dietaryPreferences"
-            name="dietaryPreferences"
-            autoComplete="off"
-            maxLength={500}
-            value={dietaryPreferences}
-            onChange={(event) => setDietaryPreferences(event.target.value)}
-          />
-        </div>
-      </div>
-      <div className="field">
-        <label htmlFor="conversationTopics">
-          What conversation topics would you enjoy getting another woman&apos;s perspective on?{" "}
-          <span className="optional">optional</span>
-        </label>
-        <textarea
-          id="conversationTopics"
-          name="conversationTopics"
-          rows={3}
-          maxLength={1000}
-          value={conversationTopics}
-          onChange={(event) => setConversationTopics(event.target.value)}
-        />
-      </div>
-      <div className="field">
-        <label htmlFor="note">What brings you to the table?</label>
-        <textarea
-          id="note"
-          name="note"
-          rows={3}
-          maxLength={1000}
-          value={note}
-          onChange={(event) => setNote(event.target.value)}
-        />
       </div>
       <div className="hp" aria-hidden="true">
         <label htmlFor="company">Company</label>
@@ -185,9 +220,9 @@ export function WaitlistForm() {
       </div>
       {error ? <p className="form-error" role="alert">{error}</p> : null}
       <button className="btn" type="submit" disabled={pending}>
-        {pending ? "Saving your seat…" : "Save Your Seat"}
+        {pending ? "Joining…" : "Join the Waitlist"}
       </button>
-      <p className="fine">This waitlist is for Say Grace dinners only. No payment is taken here.</p>
+      <p className="fine">This waitlist is for Say Grace — A Dinner Invitation. No payment is taken here.</p>
     </form>
   );
 }
