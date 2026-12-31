@@ -1,6 +1,6 @@
 # Deeply Well Daughters, LLC
 
-Landing page for Deeply Well Daughters, LLC in Charlotte, North Carolina. The house presents Say Grace — A Dinner Invitation, Gathering Graces, and Summer Salons. The waitlist currently saves seats for Say Grace — A Dinner Invitation only.
+Landing page for Deeply Well Daughters, LLC in Charlotte, North Carolina. The house presents Say Grace — A Dinner Invitation and Summer Salons. The waitlist is for Say Grace — A Dinner Invitation only. Joining the waitlist records a Founding Member.
 
 ## Local development
 

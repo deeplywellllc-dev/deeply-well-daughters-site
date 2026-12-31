@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
-import { Cormorant_Garamond, Figtree } from "next/font/google";
+import { Figtree, Noto_Serif } from "next/font/google";
 import localFont from "next/font/local";
+import { SITE_NAME, SITE_URL } from "@/lib/site";
 import "./globals.css";
 
-const serif = Cormorant_Garamond({
+const serif = Noto_Serif({
   subsets: ["latin"],
   weight: ["500", "600", "700"],
   variable: "--font-serif",
@@ -24,9 +25,20 @@ const hand = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "Deeply Well Daughters, LLC · Charlotte",
+  metadataBase: new URL(SITE_URL),
+  title: {
+    default: "Deeply Well Daughters — a community for women across generations",
+    template: "%s",
+  },
   description:
-    "Deeply Well Daughters, LLC presents Say Grace — A Dinner Invitation, Gathering Graces, and Summer Salons in Charlotte, North Carolina.",
+    "Deeply Well Daughters, LLC is a community for women across generations. Say Grace — A Dinner Invitation is our signature dinner in Charlotte.",
+  openGraph: {
+    siteName: SITE_NAME,
+    images: [{ url: "/og.jpg", width: 1200, height: 630, type: "image/jpeg" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+  },
 };
 
 export default function RootLayout({
@@ -36,14 +48,6 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" data-scroll-behavior="smooth">
-      <head>
-        <meta property="og:title" content="Deeply Well Daughters, LLC" />
-        <meta property="og:image" content="/og.jpg" />
-        <meta property="og:image:type" content="image/jpeg" />
-        <meta property="og:image:width" content="1200" />
-        <meta property="og:image:height" content="630" />
-        <meta name="twitter:card" content="summary_large_image" />
-      </head>
       <body className={`${serif.variable} ${sans.variable} ${hand.variable}`}>{children}</body>
     </html>
   );

@@ -51,7 +51,11 @@ export function SignupsTable({ rows }: { rows: SignupRecord[] }) {
                 <th>Name</th>
                 <th>Email</th>
                 <th>City</th>
+                <th>Age range</th>
                 <th>Age</th>
+                <th>Founding Member</th>
+                <th>Conversation</th>
+                <th>Conversation note</th>
                 <th>Conversation topics</th>
                 <th>Friend email</th>
                 <th>Dietary preferences</th>
@@ -67,7 +71,11 @@ export function SignupsTable({ rows }: { rows: SignupRecord[] }) {
                   <td>{row.full_name}</td>
                   <td>{row.email}</td>
                   <td>{cell(row.city)}</td>
+                  <td>{cell(row.age_range)}</td>
                   <td>{cell(row.age)}</td>
+                  <td>{row.founding_member ? "Yes" : "No"}</td>
+                  <td>{cell(row.conversation_choice)}</td>
+                  <td>{cell(row.conversation_other)}</td>
                   <td>{cell(row.conversation_topics)}</td>
                   <td>{cell(row.friend_email)}</td>
                   <td>{cell(row.dietary_preferences)}</td>
