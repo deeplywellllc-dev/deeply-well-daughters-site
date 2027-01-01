@@ -222,7 +222,7 @@ export function WaitlistForm() {
       <button className="btn" type="submit" disabled={pending}>
         {pending ? "Joining…" : "Join the Waitlist"}
       </button>
-      <p className="fine">This waitlist is for Say Grace — A Dinner Invitation. No payment is taken here.</p>
+      <p className="fine">This waitlist is for Say Grace | A Long Table Dinner. No payment is taken here.</p>
     </form>
   );
 }

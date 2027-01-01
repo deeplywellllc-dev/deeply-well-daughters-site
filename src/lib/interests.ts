@@ -1,6 +1,6 @@
 export const SAY_GRACE_INTEREST = {
   id: "saygrace",
-  label: "Say Grace — A Dinner Invitation",
+  label: "Say Grace | A Long Table Dinner",
 } as const;
 
 export const LEGACY_INTERESTS = [

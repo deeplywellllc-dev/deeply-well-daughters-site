@@ -3,9 +3,9 @@ import Link from "next/link";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
 
-const TITLE = "Say Grace — A Dinner Invitation | Charlotte";
+const TITLE = "Say Grace | A Long Table Dinner | Charlotte";
 const DESCRIPTION =
-  "Say Grace — A Dinner Invitation is the signature dinner of Deeply Well Daughters, LLC, bringing women of all ages together in Charlotte for delicious conversation.";
+  "Say Grace | A Long Table Dinner is the signature dinner of Deeply Well Daughters, LLC, bringing women of all ages together in Charlotte for delicious conversation.";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -29,9 +29,9 @@ export default function SayGracePage() {
           <div className="wrap">
             <div className="salon-copy">
               <p className="eyebrow">Charlotte · March 2027</p>
-              <h1>Say Grace — A Dinner Invitation</h1>
+              <h1>Say Grace | A Long Table Dinner</h1>
               <p>
-                Say Grace — A Dinner Invitation is our signature dinner, bringing women of all ages together for
+                Say Grace | A Long Table Dinner is our signature dinner, bringing women of all ages together for
                 delicious conversation.
               </p>
               <p>The first dinner is Saturday, March 6, 2027.</p>
