@@ -7,7 +7,7 @@ import { WaitlistForm } from "@/components/WaitlistForm";
 
 const HOME_TITLE = "Deeply Well Daughters — a community for women across generations";
 const HOME_DESCRIPTION =
-  "Deeply Well Daughters, LLC is a community for women across generations. Join the waitlist for Say Grace — A Dinner Invitation.";
+  "Deeply Well Daughters, LLC is a community for women across generations. Join the waitlist for Say Grace | A Long Table Dinner.";
 
 export const metadata: Metadata = {
   title: HOME_TITLE,
@@ -48,7 +48,8 @@ export default function HomePage() {
               <br />
               So I&apos;m setting one.
             </p>
-            <p className="hero-event">Say Grace — A Dinner Invitation</p>
+            <p className="hero-event">Say Grace | A Long Table Dinner</p>
+            <p className="hero-note">Wisdom on one side of you. Possibility on the other.</p>
             <a className="btn btn-navy" href="#waitlist">Join the Waitlist</a>
           </div>
         </section>

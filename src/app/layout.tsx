@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     template: "%s",
   },
   description:
-    "Deeply Well Daughters, LLC is a community for women across generations. Say Grace — A Dinner Invitation is our signature dinner in Charlotte.",
+    "Deeply Well Daughters, LLC is a community for women across generations. Say Grace | A Long Table Dinner is our signature dinner in Charlotte.",
   openGraph: {
     siteName: SITE_NAME,
     images: [{ url: "/og.jpg", width: 1200, height: 630, type: "image/jpeg" }],

@@ -230,7 +230,15 @@ p { margin: 0 0 1rem; }
 }
 
 .hero-sub { font-size: clamp(1.05rem, 2vw, 1.25rem); }
-.hero-event { margin-bottom: 1.45rem; font-size: 1.05rem; }
+.hero-event { margin-bottom: 0.7rem; font-size: 1.05rem; }
+.hero-note {
+  margin: 0 0 1.45rem;
+  color: var(--navy);
+  font-family: var(--font-serif), "Noto Serif", serif;
+  font-size: 0.98rem;
+  font-style: italic;
+  font-weight: 500;
+}
 
 .home-copy { max-width: 42rem; }
 .home-links {

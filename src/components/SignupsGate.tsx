@@ -46,7 +46,7 @@ export function SignupsGate({ locked }: { locked: boolean }) {
     <form className="admin-card wait-form" onSubmit={onSubmit}>
       <p className="eyebrow">Signup list</p>
       <h1>Review the table</h1>
-      <p>Enter the access key to see Say Grace — A Dinner Invitation seats.</p>
+      <p>Enter the access key to see Say Grace | A Long Table Dinner seats.</p>
       <div className="field">
         <label htmlFor="token">Access key</label>
         <input
