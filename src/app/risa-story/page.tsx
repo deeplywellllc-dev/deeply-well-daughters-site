@@ -39,7 +39,7 @@ export default function RisaStoryPage() {
                 in the most unexpected places.
               </p>
               <p>
-                It started around a conference room table with Brandi, Joy, and an order from our favorite Ethiopian
+                It started around a conference room table with Brandi, Joy, and food from our favorite Ethiopian
                 restaurant. Brandi was building a brilliant nonprofit, Joy was building a beautiful blended family, and
                 I was rebuilding my life.
               </p>
