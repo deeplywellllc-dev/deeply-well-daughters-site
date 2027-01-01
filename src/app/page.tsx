@@ -43,7 +43,11 @@ export default function HomePage() {
             <h1>
               The most delicious conversation of your life might be across from a woman twice your age. Or half of it.
             </h1>
-            <p className="hero-sub">But we&apos;re rarely at the same table. So I&apos;m setting one.</p>
+            <p className="hero-sub">
+              But we&apos;re rarely at the same table.
+              <br />
+              So I&apos;m setting one.
+            </p>
             <p className="hero-event">Say Grace — A Dinner Invitation</p>
             <a className="btn btn-navy" href="#waitlist">Join the Waitlist</a>
           </div>

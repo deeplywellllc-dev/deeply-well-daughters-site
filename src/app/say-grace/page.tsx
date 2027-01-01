@@ -38,7 +38,11 @@ export default function SayGracePage() {
               <p>
                 The most delicious conversation of your life might be across from a woman twice your age. Or half of it.
               </p>
-              <p>But we&apos;re rarely at the same table. So I&apos;m setting one.</p>
+              <p>
+                But we&apos;re rarely at the same table.
+                <br />
+                So I&apos;m setting one.
+              </p>
               <p>
                 One long table hosted for women at unique ages and stages of life. And a question you lean over the
                 beautiful place setting to answer.
