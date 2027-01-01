@@ -49,7 +49,7 @@ export default function HomePage() {
               So I&apos;m setting one.
             </p>
             <p className="hero-event">Say Grace | A Long Table Dinner</p>
-            <p className="hero-note">Wisdom on one side of you. Possibility on the other.</p>
+            <p className="hero-note">Wisdom on one side of you. Possibility on the&nbsp;other.</p>
             <a className="btn btn-navy" href="#waitlist">Join the Waitlist</a>
           </div>
         </section>
